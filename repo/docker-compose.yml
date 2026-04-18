@@ -1,0 +1,11 @@
+services:
+  test:
+    image: ubuntu:22.04
+    working_dir: /project
+    volumes:
+      - .:/project
+    command: >
+      bash -c "
+        chmod +x ./run_tests.sh &&
+        ./run_tests.sh
+      "
